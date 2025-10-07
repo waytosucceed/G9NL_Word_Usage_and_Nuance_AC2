@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "What is the connotation of the underlined word?<br><b>During the critique, her colleague’s <i><u>acerbic</u></i> remarks cut far deeper than polite feedback.</b>",
+    "options": [
+      "Positive — complimentary and encouraging.",
+      "Negative — sharp, biting, or bitter.",
+      "Neutral — simply descriptive without emotional tone.",
+      "Mixed — both flattering and insulting at once."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What is the nuance of <b><i><u>lofty</u></i></b> here?<br><b>The committee’s lofty statements about fairness felt inspiring but out of touch with the students.</b>",
+    "options": [
+      "Arrogant and dismissive toward ordinary concerns.",
+      "Noble, elevated, and aspirational.",
+      "Literally tall or physically elevated.",
+      "Trivial and insignificant."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Arrange the following words from the highest intensity to the lowest intensity: <ul style='text-align:start'><li>Rage</li><li>Ire</li><li>Indignation</li><li>Annoyance</li></ul>",
+    "options": [
+      "Rage > Indignation > Ire > Annoyance",
+      "Indignation > Rage > Ire > Annoyance",
+      "Ire > Rage > Indignation > Annoyance",
+      "Rage > Ire > Indignation > Annoyance"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What nuance does <b><i><u>unimpeachable</u></i></b> carry in this context?<br><b>The scientist’s methodology was described as unimpeachable, so the report met little scrutiny.</b>",
+    "options": [
+      "Legally impossible to convict.",
+      "Old-fashioned term meaning ‘refutable’.",
+      "Unquestionably credible and above reproach.",
+      "Emotionally distant or cold."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which synonym best preserves the nuance of <b><u>ardent</u></b> here?<br><b>The reformer delivered an <u>ardent</u> plea for systemic change that moved many listeners.</b>",
+    "options": [
+      "Lukewarm",
+      "Zealous",
+      "Indifferent",
+      "Passive"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which option shows the correct ordering from greatest to least intensity:<ul style='text-align:start'><li>Overwhelming</li><li>Considerable</li><li>Moderate</li><li>Slight</li></ul>",
+    "options": [
+      "Overwhelming > Considerable > Moderate > Slight",
+      "Moderate > Considerable > Slight > Overwhelming",
+      "Slight > Moderate > Considerable > Overwhelming",
+      "Considerable > Overwhelming > Moderate > Slight"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Which sentence demonstrates the contested, hyperbolic modern usage of literally (i.e., used figuratively rather than in its original strict sense)?",
+    "options": [
+      "“I was so surprised I literally flew out of my chair.”",
+      "“She literally signed the contract yesterday.”",
+      "“The document literally contained the exact phrase they quoted.”",
+      "“He literally finished his thesis last Friday.”"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "What connotative tone does <b><u></i>stern</i></u></b> most strongly suggest here?<br><b>When the headteacher entered, her stern expression quieted the noisy corridor.</b>",
+    "options": [
+      "Positive — warmly affirming and encouraging.",
+      "Negative — severe, strict, or forbidding.",
+      "Neutral — merely describing facial features.",
+      "Playful — mild reproach delivered jokingly."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which synonym best preserves the deliberate, difficult-perception nuance of discerned?<br><b>From the blurred image, the investigator discerned a faint insignia.</b>",
+    "options": [
+      "Saw",
+      "Noticed",
+      "Perceived",
+      "Glimpsed"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "In the following sentence, if you replace <b><u><i>catastrophic</i></u></b>, which option most reduces the word’s intensity (i.e., weakens the sense of severity) while still producing a grammatical sentence?<br><b>“The committee suffered a <u>catastrophic</u> collapse of funding that halted the entire initiative.”</b>",
+    "options": [
+      "Serious",
+      "Severe",
+      "Detrimental",
+      "Minor"
+    ],
+    "correct": 3
+  }
+]
